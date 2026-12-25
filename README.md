@@ -61,14 +61,6 @@ Software Engineer and Full Stack Developer focused on the **MERN** ecosystem.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-tau-lilac-85.vercel.app/api/top-langs/?username=as-devy&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
-</div>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=100&section=footer" width="100%" alt="" />
